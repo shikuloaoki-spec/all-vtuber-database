@@ -3,5 +3,8 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: './',
+  // vite.config.js
+export default defineConfig({
+  plugins: [react()],
+  base: '/all-vtuber-database/',  // ← リポジトリ名に合わせる
 })
